@@ -1,0 +1,18 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@custom-variant",
+      "description": "Tailwind CSS v4 directive to define a custom variant selector (such as class-based dark mode)."
+    },
+    {
+      "name": "@theme",
+      "description": "Tailwind CSS v4 directive to define theme design tokens."
+    },
+    {
+      "name": "@utility",
+      "description": "Tailwind CSS v4 directive to register a custom utility."
+    }
+  ]
+}
+
