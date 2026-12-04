@@ -38,11 +38,11 @@ export default function Hero({ onNavigate }) {
             <span>{personalInfo.availability}</span>
           </div>
 
-          <h1 className="mt-5 font-display text-[1.95rem] font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.1rem] xl:text-[3.5rem] dark:text-white">
+          <h1 className="mt-5 font-display text-[clamp(1.65rem,6.6vw,3.5rem)] font-extrabold tracking-tight text-slate-900 dark:text-white">
             <span className="block text-xl font-bold text-slate-600 sm:text-2xl dark:text-slate-300">
               Hi, I&apos;m
             </span>
-            <span className="mt-1 inline-block whitespace-nowrap bg-gradient-to-r from-sky-500 via-cyan-400 to-indigo-500 bg-clip-text pb-2 leading-[1.2] text-transparent">
+            <span className="mt-1 inline-block max-w-full whitespace-nowrap bg-gradient-to-r from-sky-500 via-cyan-400 to-indigo-500 bg-clip-text pb-2 leading-[1.2] text-transparent">
               {personalInfo.name}
             </span>
           </h1>
@@ -75,7 +75,7 @@ export default function Hero({ onNavigate }) {
             <button
               type="button"
               onClick={() => onNavigate("projects")}
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-sky-500/25 transition-all hover:-translate-y-0.5 hover:brightness-110 sm:text-base"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-sky-500/25 transition-all hover:-translate-y-0.5 hover:brightness-110 sm:w-auto sm:text-base"
             >
               <span>Explore Projects</span>
               <ArrowRight className="h-4 w-4" />
@@ -84,7 +84,7 @@ export default function Hero({ onNavigate }) {
             <a
               href={personalInfo.resumeUrl}
               download="Sabari_Abinaya_K_Resume.pdf"
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 shadow-xs transition-all hover:-translate-y-0.5 hover:border-sky-500 hover:text-sky-600 sm:text-base dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-sky-400 dark:hover:text-sky-400"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 shadow-xs transition-all hover:-translate-y-0.5 hover:border-sky-500 hover:text-sky-600 sm:w-auto sm:text-base dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-sky-400 dark:hover:text-sky-400"
             >
               <Download className="h-4 w-4" />
               <span>Download Resume</span>
@@ -93,7 +93,7 @@ export default function Hero({ onNavigate }) {
             <button
               type="button"
               onClick={() => onNavigate("contact")}
-              className="inline-flex items-center gap-2 rounded-xl border border-transparent px-4 py-3.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-100 sm:text-base dark:text-slate-300 dark:hover:bg-slate-800/70"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-transparent px-4 py-3.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-100 sm:w-auto sm:text-base dark:text-slate-300 dark:hover:bg-slate-800/70"
             >
               <Mail className="h-4 w-4" />
               <span>Contact Me</span>

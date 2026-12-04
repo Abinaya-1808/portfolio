@@ -482,7 +482,7 @@ export const certificates = [
     issuer: "AWS Training & Certification",
     date: "04 Nov 2026",
     category: "AWS & Cloud",
-    image: "/assets/certificates/aws-solutions-architect-associate.png",
+    image: "/assets/certificates/aws-solutions-architect-associate.jpg",
     pdfUrl: "/assets/certificates/pdfs/aws-solutions-architect-associate.pdf",
   },
   {
@@ -491,7 +491,7 @@ export const certificates = [
     issuer: "AWS Training & Certification",
     date: "04 Nov 2026",
     category: "AWS & Cloud",
-    image: "/assets/certificates/aws-ai-practitioner.png",
+    image: "/assets/certificates/aws-ai-practitioner.jpg",
     pdfUrl: "/assets/certificates/pdfs/aws-ai-practitioner.pdf",
   },
   {
@@ -500,7 +500,7 @@ export const certificates = [
     issuer: "AWS Training & Certification",
     date: "04 Nov 2026",
     category: "AWS & Cloud",
-    image: "/assets/certificates/aws-cloud-practitioner.png",
+    image: "/assets/certificates/aws-cloud-practitioner.jpg",
     pdfUrl: "/assets/certificates/pdfs/aws-cloud-practitioner.pdf",
   },
 
@@ -614,7 +614,7 @@ export const certificates = [
     date: "14 Nov 2026",
     certId: "cb764344-b51e-4643-848f-24f9940bc41d",
     category: "Cisco",
-    image: "/assets/certificates/cisco-data-analytics-essentials.png",
+    image: "/assets/certificates/cisco-data-analytics-essentials.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-data-analytics-essentials.pdf",
   },
   {
@@ -624,7 +624,7 @@ export const certificates = [
     date: "03 Nov 2026",
     certId: "6d84d110-64bf-4539-bde0-911f4c15196a",
     category: "Cisco",
-    image: "/assets/certificates/cisco-exploring-networking-packet-tracer.png",
+    image: "/assets/certificates/cisco-exploring-networking-packet-tracer.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-exploring-networking-packet-tracer.pdf",
   },
   {
@@ -634,7 +634,7 @@ export const certificates = [
     date: "09 Sep 2026",
     certId: "328ae77f-383b-4cf5-98f6-4dd394ecdf2f",
     category: "Cisco",
-    image: "/assets/certificates/cisco-intro-iot.png",
+    image: "/assets/certificates/cisco-intro-iot.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-intro-iot.pdf",
   },
   {
@@ -644,7 +644,7 @@ export const certificates = [
     date: "14 Jul 2026",
     certId: "0c28b446-82b7-4240-80df-a8c6c506196f",
     category: "Cisco",
-    image: "/assets/certificates/cisco-getting-started-packet-tracer.png",
+    image: "/assets/certificates/cisco-getting-started-packet-tracer.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-getting-started-packet-tracer.pdf",
   },
   {
@@ -654,7 +654,7 @@ export const certificates = [
     date: "09 Jul 2026",
     certId: "5bcb0771-22de-42da-8265-73152060bcc2",
     category: "Cisco",
-    image: "/assets/certificates/cisco-javascript-essentials-1.png",
+    image: "/assets/certificates/cisco-javascript-essentials-1.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-javascript-essentials-1.pdf",
   },
   {
@@ -664,7 +664,7 @@ export const certificates = [
     date: "09 Jul 2026",
     certId: "c054c5a9-cf3a-4b42-ac6c-029a9713a3a8",
     category: "Cisco",
-    image: "/assets/certificates/cisco-python-essentials-1.png",
+    image: "/assets/certificates/cisco-python-essentials-1.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-python-essentials-1.pdf",
   },
   {
@@ -674,7 +674,7 @@ export const certificates = [
     date: "12 Jun 2026",
     certId: "07a75e85-9bf0-4e06-98c2-85ac089b830d",
     category: "Cisco",
-    image: "/assets/certificates/cisco-networking-basics.png",
+    image: "/assets/certificates/cisco-networking-basics.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-networking-basics.pdf",
   },
   {
@@ -684,7 +684,7 @@ export const certificates = [
     date: "04 Jun 2026",
     certId: "ee758f3a-2aab-4f5e-a36e-c77c79e18223",
     category: "Cisco",
-    image: "/assets/certificates/cisco-apply-ai-customer-reviews.png",
+    image: "/assets/certificates/cisco-apply-ai-customer-reviews.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-apply-ai-customer-reviews.pdf",
   },
   {
@@ -693,7 +693,7 @@ export const certificates = [
     issuer: "Cisco Networking Academy & Python Institute",
     date: "06 Feb 2026",
     category: "Cisco",
-    image: "/assets/certificates/cisco-python-essentials-2.png",
+    image: "/assets/certificates/cisco-python-essentials-2.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-python-essentials-2.pdf",
   },
   {
@@ -702,7 +702,7 @@ export const certificates = [
     issuer: "Cisco Networking Academy",
     date: "06 Feb 2026",
     category: "Cisco",
-    image: "/assets/certificates/cisco-intro-cybersecurity.png",
+    image: "/assets/certificates/cisco-intro-cybersecurity.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-intro-cybersecurity.pdf",
   },
   {
@@ -711,7 +711,7 @@ export const certificates = [
     issuer: "Cisco Networking Academy",
     date: "18 Jan 2026",
     category: "Cisco",
-    image: "/assets/certificates/cisco-os-basics.png",
+    image: "/assets/certificates/cisco-os-basics.jpg",
     pdfUrl: "/assets/certificates/pdfs/cisco-os-basics.pdf",
   },
 
@@ -722,7 +722,7 @@ export const certificates = [
     issuer: "Tech Mahindra Foundation • Skill India Digital Hub",
     date: "01 Sep 2026",
     category: "Skill India",
-    image: "/assets/certificates/skillindia-cybersecurity.png",
+    image: "/assets/certificates/skillindia-cybersecurity.jpg",
     pdfUrl: "/assets/certificates/pdfs/skillindia-cybersecurity.pdf",
   },
   {
