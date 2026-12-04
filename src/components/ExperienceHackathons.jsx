@@ -49,39 +49,39 @@ export default function ExperienceHackathons({ onNavigate }) {
                       <Briefcase className="h-5 w-5" />
                     </div>
                     <div>
-                      <h3 className="font-display text-xl font-bold text-slate-900 dark:text-white">
+                      <h3 className="font-display text-xl font-extrabold text-slate-950 dark:font-bold dark:text-white">
                         {intern.role}
                       </h3>
-                      <p className="text-base font-semibold text-sky-600 dark:text-sky-400">
+                      <p className="text-base font-bold text-sky-700 dark:font-semibold dark:text-sky-400">
                         {intern.company}
                       </p>
                     </div>
                   </div>
-                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                  <span className="rounded-full border border-emerald-600/40 bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-800 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:font-semibold dark:text-emerald-300">
                     {intern.mode}
                   </span>
                 </div>
 
-                <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-500 dark:text-slate-400">
+                <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-slate-700 dark:font-normal dark:text-slate-400">
                   <span className="inline-flex items-center gap-1">
-                    <Calendar className="h-3.5 w-3.5 text-sky-500" />
+                    <Calendar className="h-3.5 w-3.5 text-sky-600 dark:text-sky-500" />
                     {intern.duration}
                   </span>
                   <span className="inline-flex items-center gap-1">
-                    <MapPin className="h-3.5 w-3.5 text-indigo-500" />
+                    <MapPin className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-500" />
                     {intern.location}
                   </span>
                 </div>
 
-                <div className="mt-4 rounded-xl border border-slate-200/80 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-900/70">
-                  <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">
+                <div className="mt-4 rounded-xl border border-slate-300/80 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-900/70">
+                  <p className="text-sm font-bold text-slate-900 dark:font-semibold dark:text-slate-200">
                     Key Deliverable: {intern.projectHighlight}
                   </p>
                   <div className="mt-2 flex flex-wrap gap-1.5">
                     {intern.techStack.map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-md bg-white px-2.5 py-1 font-mono text-xs text-slate-700 shadow-2xs dark:bg-slate-950 dark:text-slate-300"
+                        className="rounded-md border border-slate-300/80 bg-white px-2.5 py-1 font-mono text-xs font-semibold text-slate-900 shadow-2xs dark:border-transparent dark:bg-slate-950 dark:font-normal dark:text-slate-300"
                       >
                         {tech}
                       </span>
@@ -89,7 +89,7 @@ export default function ExperienceHackathons({ onNavigate }) {
                   </div>
                 </div>
 
-                <ul className="mt-4 space-y-2 text-base text-slate-600 dark:text-slate-300">
+                <ul className="mt-4 space-y-2 text-base font-medium text-slate-800 dark:font-normal dark:text-slate-300">
                   {intern.bullets.map((b) => (
                     <li key={b} className="flex items-start gap-2">
                       <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500" />
@@ -149,13 +149,13 @@ export default function ExperienceHackathons({ onNavigate }) {
                     <Trophy className="h-5 w-5" />
                   </div>
                   <div>
-                    <h4 className="font-display text-lg font-bold text-slate-900 dark:text-white">
+                    <h4 className="font-display text-lg font-extrabold text-slate-950 dark:font-bold dark:text-white">
                       {hack.title}
                     </h4>
-                    <p className="mt-0.5 text-base text-slate-600 dark:text-slate-300">
+                    <p className="mt-0.5 text-base font-semibold text-slate-800 dark:font-normal dark:text-slate-300">
                       {hack.organizer}
                     </p>
-                    <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                    <p className="mt-1 text-sm font-medium text-slate-700 dark:font-normal dark:text-slate-400">
                       {hack.date}
                     </p>
                   </div>

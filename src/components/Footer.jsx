@@ -32,14 +32,14 @@ export default function Footer({ onNavigate }) {
               </span>
               <span>{personalInfo.name}</span>
             </button>
-            <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
+            <p className="mt-2 text-sm font-medium text-slate-700 dark:font-normal dark:text-slate-400">
               {personalInfo.degree} • {personalInfo.location}
             </p>
           </div>
 
           <nav
             aria-label="Footer navigation"
-            className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-slate-600 dark:text-slate-300"
+            className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-slate-800 dark:font-medium dark:text-slate-300"
           >
             {quickNav.map((item) => (
               <button
@@ -90,7 +90,7 @@ export default function Footer({ onNavigate }) {
           </div>
         </div>
 
-        <div className="mt-6 flex flex-col items-center justify-between gap-2 text-center text-sm text-slate-500 sm:flex-row sm:text-left dark:text-slate-400">
+        <div className="mt-6 flex flex-col items-center justify-between gap-2 text-center text-sm font-medium text-slate-700 sm:flex-row sm:text-left dark:font-normal dark:text-slate-400">
           <p>
             &copy; {year}{" "}
             <strong className="text-slate-700 dark:text-slate-200">

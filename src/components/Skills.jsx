@@ -48,7 +48,7 @@ export default function Skills() {
               Skills &amp; Technologies
             </h2>
           </div>
-          <p className="max-w-md text-base text-slate-600 dark:text-slate-400">
+          <p className="max-w-md text-base font-medium text-slate-700 dark:font-normal dark:text-slate-400">
             Full-stack engineering paired with AI/ML foundations, cloud platforms, and Data Structures &amp; Algorithms.
           </p>
         </div>
@@ -68,7 +68,7 @@ export default function Skills() {
                   >
                     <Icon className="h-4 w-4" />
                   </div>
-                  <h3 className="font-display text-base font-bold text-slate-900 dark:text-white">
+                  <h3 className="font-display text-base font-extrabold text-slate-950 dark:font-bold dark:text-white">
                     {group.title}
                   </h3>
                 </div>
@@ -77,7 +77,7 @@ export default function Skills() {
                   {group.items.map((skill) => (
                     <span
                       key={skill}
-                      className="rounded-lg border border-slate-200/80 bg-slate-50 px-3 py-1.5 text-sm font-medium text-slate-700 dark:border-slate-800 dark:bg-slate-900/90 dark:text-slate-300"
+                      className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-semibold text-slate-900 dark:border-slate-800 dark:bg-slate-900/90 dark:font-medium dark:text-slate-300"
                     >
                       {skill}
                     </span>

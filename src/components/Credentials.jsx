@@ -78,10 +78,10 @@ export default function Credentials() {
                 <Cloud className="h-5 w-5" />
               </div>
               <div>
-                <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">
+                <h3 className="font-display text-lg font-extrabold text-slate-950 dark:font-bold dark:text-white">
                   Salesforce Trailhead
                 </h3>
-                <p className="text-xs font-medium text-sky-600 dark:text-sky-400">
+                <p className="text-xs font-bold text-sky-700 dark:font-medium dark:text-sky-400">
                   {salesforceProfile.rank} Rank • {salesforceProfile.agentblazer}
                 </p>
               </div>
@@ -99,27 +99,27 @@ export default function Credentials() {
           </div>
 
           <div className="mt-5 grid grid-cols-3 gap-3">
-            <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-900/70">
-              <p className="font-display text-xl font-extrabold text-slate-900 dark:text-white">
+            <div className="rounded-xl border border-slate-300/80 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-900/70">
+              <p className="font-display text-xl font-extrabold text-slate-950 dark:text-white">
                 {salesforceProfile.badges}
               </p>
-              <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
+              <p className="text-xs font-semibold text-slate-700 dark:font-medium dark:text-slate-400">
                 Badges
               </p>
             </div>
-            <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-900/70">
-              <p className="font-display text-xl font-extrabold text-sky-600 dark:text-sky-400">
+            <div className="rounded-xl border border-slate-300/80 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-900/70">
+              <p className="font-display text-xl font-extrabold text-sky-700 dark:text-sky-400">
                 {salesforceProfile.points}
               </p>
-              <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
+              <p className="text-xs font-semibold text-slate-700 dark:font-medium dark:text-slate-400">
                 Points
               </p>
             </div>
-            <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-900/70">
-              <p className="font-display text-xl font-extrabold text-indigo-600 dark:text-indigo-400">
+            <div className="rounded-xl border border-slate-300/80 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-900/70">
+              <p className="font-display text-xl font-extrabold text-indigo-700 dark:text-indigo-400">
                 {salesforceProfile.superbadgesCount}
               </p>
-              <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
+              <p className="text-xs font-semibold text-slate-700 dark:font-medium dark:text-slate-400">
                 Superbadges
               </p>
             </div>
@@ -131,11 +131,11 @@ export default function Credentials() {
                 key={sb.name}
                 className="flex items-center justify-between rounded-xl border border-slate-200/80 bg-slate-50 px-3.5 py-2 text-xs dark:border-slate-800 dark:bg-slate-900/70"
               >
-                <span className="inline-flex items-center gap-2 font-semibold text-slate-800 dark:text-slate-200">
-                  <BadgeCheck className="h-4 w-4 text-emerald-500" />
+                <span className="inline-flex items-center gap-2 font-bold text-slate-900 dark:font-semibold dark:text-slate-200">
+                  <BadgeCheck className="h-4 w-4 text-emerald-600 dark:text-emerald-500" />
                   {sb.name}
                 </span>
-                <span className="text-slate-500 dark:text-slate-400">{sb.completed}</span>
+                <span className="font-semibold text-slate-700 dark:font-normal dark:text-slate-400">{sb.completed}</span>
               </div>
             ))}
           </div>
@@ -175,10 +175,10 @@ export default function Credentials() {
                 <Code2 className="h-5 w-5" />
               </div>
               <div>
-                <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">
+                <h3 className="font-display text-lg font-extrabold text-slate-950 dark:font-bold dark:text-white">
                   Competitive Programming &amp; Roles
                 </h3>
-                <p className="text-xs text-slate-500 dark:text-slate-400">
+                <p className="text-xs font-medium text-slate-700 dark:font-normal dark:text-slate-400">
                   Active coding profiles &amp; community leadership
                 </p>
               </div>
@@ -194,8 +194,8 @@ export default function Credentials() {
                   className="flex min-w-0 items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold text-slate-800 transition-all hover:border-sky-400 hover:text-sky-600 dark:border-slate-800 dark:bg-slate-900/70 dark:text-slate-200 dark:hover:border-sky-500/50 dark:hover:text-sky-400"
                 >
                   <div className="min-w-0">
-                    <span className="block truncate">{cp.name}</span>
-                    <span className="block truncate font-mono text-[11px] font-normal text-slate-500 dark:text-slate-400">
+                    <span className="block truncate font-bold text-slate-900 dark:font-semibold dark:text-slate-200">{cp.name}</span>
+                    <span className="block truncate font-mono text-xs font-medium text-slate-700 dark:font-normal dark:text-slate-400">
                       @{cp.handle}
                     </span>
                   </div>
@@ -218,10 +218,10 @@ export default function Credentials() {
                     <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-sky-500" />
                   )}
                   <div>
-                    <p className="text-xs font-bold text-slate-900 dark:text-white">
+                    <p className="text-xs font-bold text-slate-950 dark:text-white">
                       {item.title}
                     </p>
-                    <p className="mt-0.5 text-[11px] text-slate-500 dark:text-slate-400">
+                    <p className="mt-0.5 text-xs font-medium text-slate-700 dark:font-normal dark:text-slate-400">
                       {item.subtitle} • {item.date}
                     </p>
                   </div>
@@ -347,17 +347,17 @@ export default function Credentials() {
               <div className="flex flex-1 flex-col justify-between p-3.5">
                 <div>
                   <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-md bg-sky-500/10 px-2 py-0.5 font-mono text-[10px] font-semibold text-sky-700 dark:text-sky-300">
+                    <span className="rounded-md bg-sky-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-sky-800 dark:bg-sky-500/10 dark:font-semibold dark:text-sky-300">
                       {cert.category}
                     </span>
-                    <span className="text-[11px] text-slate-500 dark:text-slate-400">
+                    <span className="text-xs font-semibold text-slate-700 dark:font-normal dark:text-slate-400">
                       {cert.date}
                     </span>
                   </div>
-                  <h4 className="mt-2 line-clamp-2 font-display text-sm font-bold text-slate-900 dark:text-white">
+                  <h4 className="mt-2 line-clamp-2 font-display text-sm font-extrabold text-slate-950 dark:font-bold dark:text-white">
                     {cert.title}
                   </h4>
-                  <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
+                  <p className="mt-1 text-xs font-semibold text-slate-700 dark:font-normal dark:text-slate-400">
                     {cert.issuer}
                   </p>
                 </div>

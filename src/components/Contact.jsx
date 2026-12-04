@@ -110,7 +110,7 @@ export default function Contact() {
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
             Contact &amp; Connect
           </h2>
-          <p className="mt-2 max-w-2xl text-base text-slate-600 dark:text-slate-400">
+          <p className="mt-2 max-w-2xl text-base font-medium text-slate-800 dark:font-normal dark:text-slate-400">
             Interested in internships, AI/ML collaborations, or full-stack software projects? Feel free to reach out directly or send a message below.
           </p>
         </div>
@@ -129,12 +129,12 @@ export default function Contact() {
                   <div className="flex min-w-0 flex-1 items-start gap-3">
                     <Mail className="mt-0.5 h-4 w-4 shrink-0 text-sky-500" />
                     <div className="min-w-0 flex-1">
-                      <p className="text-xs font-semibold text-slate-500 uppercase dark:text-slate-400">
+                      <p className="text-xs font-bold text-slate-700 uppercase dark:font-semibold dark:text-slate-400">
                         Email
                       </p>
                       <a
                         href={`mailto:${personalInfo.email}`}
-                        className="block break-all text-sm font-semibold text-slate-900 hover:text-sky-600 sm:truncate dark:text-white dark:hover:text-sky-400"
+                        className="block break-all text-sm font-bold text-slate-950 hover:text-sky-700 sm:truncate dark:font-semibold dark:text-white dark:hover:text-sky-400"
                       >
                         {personalInfo.email}
                       </a>
@@ -182,12 +182,12 @@ export default function Contact() {
                 <div className="flex items-start gap-3 rounded-xl border border-slate-200/80 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-900/70">
                   <Phone className="mt-0.5 h-4 w-4 shrink-0 text-indigo-500" />
                   <div>
-                    <p className="text-xs font-semibold text-slate-500 uppercase dark:text-slate-400">
+                    <p className="text-xs font-bold text-slate-700 uppercase dark:font-semibold dark:text-slate-400">
                       Phone
                     </p>
                     <a
                       href={`tel:+91${personalInfo.phone}`}
-                      className="text-sm font-semibold text-slate-900 hover:text-sky-600 dark:text-white dark:hover:text-sky-400"
+                      className="text-sm font-bold text-slate-950 hover:text-sky-700 dark:font-semibold dark:text-white dark:hover:text-sky-400"
                     >
                       +91 {personalInfo.phone}
                     </a>
@@ -197,10 +197,10 @@ export default function Contact() {
                 <div className="flex items-start gap-3 rounded-xl border border-slate-200/80 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-900/70">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
                   <div>
-                    <p className="text-xs font-semibold text-slate-500 uppercase dark:text-slate-400">
+                    <p className="text-xs font-bold text-slate-700 uppercase dark:font-semibold dark:text-slate-400">
                       Location
                     </p>
-                    <p className="text-sm font-semibold text-slate-900 dark:text-white">
+                    <p className="text-sm font-bold text-slate-950 dark:font-semibold dark:text-white">
                       {personalInfo.location}
                     </p>
                   </div>
@@ -245,7 +245,7 @@ export default function Contact() {
             <h3 className="font-display text-xl font-bold text-slate-900 dark:text-white">
               Send a Message
             </h3>
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            <p className="mt-1 text-sm font-medium text-slate-700 dark:font-normal dark:text-slate-400">
               Complete the fields below to compose a direct email to{" "}
               <a
                 href={`mailto:${personalInfo.email}`}

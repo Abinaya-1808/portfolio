@@ -27,22 +27,22 @@ export default function AboutEducation() {
             <h3 className="mt-4 font-display text-2xl font-bold text-slate-900 dark:text-white">
               Building Practical AI &amp; Full-Stack Software
             </h3>
-            <p className="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+            <p className="mt-3 text-base font-medium leading-relaxed text-slate-800 dark:font-normal dark:text-slate-300">
               {personalInfo.intro}
             </p>
           </div>
 
           <div className="mt-6 space-y-4 border-t border-slate-200/80 pt-5 dark:border-slate-800">
             <div>
-              <div className="flex items-center gap-2 text-xs font-semibold tracking-wider text-slate-500 uppercase dark:text-slate-400">
-                <Sparkles className="h-3.5 w-3.5 text-indigo-500" />
+              <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-slate-700 uppercase dark:font-semibold dark:text-slate-400">
+                <Sparkles className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-500" />
                 <span>Core Strengths</span>
               </div>
               <div className="mt-2 flex flex-wrap gap-2">
                 {["Problem Solving", "Team Collaboration", "Communication"].map((item) => (
                   <span
                     key={item}
-                    className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-medium text-slate-700 dark:border-slate-700/80 dark:bg-slate-900/70 dark:text-slate-300"
+                    className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-semibold text-slate-900 dark:border-slate-700/80 dark:bg-slate-900/70 dark:font-medium dark:text-slate-300"
                   >
                     {item}
                   </span>
@@ -51,15 +51,15 @@ export default function AboutEducation() {
             </div>
 
             <div>
-              <div className="flex items-center gap-2 text-xs font-semibold tracking-wider text-slate-500 uppercase dark:text-slate-400">
-                <Languages className="h-3.5 w-3.5 text-emerald-500" />
+              <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-slate-700 uppercase dark:font-semibold dark:text-slate-400">
+                <Languages className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-500" />
                 <span>Languages</span>
               </div>
               <div className="mt-2 flex flex-wrap gap-2">
                 {["English", "Tamil"].map((lang) => (
                   <span
                     key={lang}
-                    className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-medium text-slate-700 dark:border-slate-700/80 dark:bg-slate-900/70 dark:text-slate-300"
+                    className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-semibold text-slate-900 dark:border-slate-700/80 dark:bg-slate-900/70 dark:font-medium dark:text-slate-300"
                   >
                     {lang}
                   </span>
@@ -88,13 +88,13 @@ export default function AboutEducation() {
                     <GraduationCap className="h-5 w-5" />
                   </div>
                   <div>
-                    <h3 className="font-display text-lg font-bold text-slate-900 sm:text-xl dark:text-white">
+                    <h3 className="font-display text-lg font-extrabold text-slate-950 sm:text-xl dark:font-bold dark:text-white">
                       {edu.degree}
                     </h3>
-                    <p className="mt-0.5 text-base font-medium text-slate-600 dark:text-slate-300">
+                    <p className="mt-0.5 text-base font-semibold text-slate-800 dark:font-medium dark:text-slate-300">
                       {edu.institution}
                     </p>
-                    <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                    <p className="mt-1 text-sm font-medium text-slate-700 dark:font-normal dark:text-slate-400">
                       {edu.period}
                       {edu.status ? ` • ${edu.status}` : ""}
                       {edu.location ? ` • ${edu.location}` : ""}
@@ -114,15 +114,15 @@ export default function AboutEducation() {
 
               {edu.coursework && (
                 <div className="mt-4 border-t border-slate-200/80 pt-3.5 dark:border-slate-800">
-                  <div className="mb-2 flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
-                    <BookOpen className="h-3.5 w-3.5 text-sky-500" />
+                  <div className="mb-2 flex items-center gap-1.5 text-xs font-bold text-slate-700 dark:font-semibold dark:text-slate-400">
+                    <BookOpen className="h-3.5 w-3.5 text-sky-600 dark:text-sky-500" />
                     <span>Relevant Coursework</span>
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {edu.coursework.map((course) => (
                       <span
                         key={course}
-                        className="rounded-md bg-slate-100 px-3 py-1 font-mono text-xs sm:text-sm text-slate-700 dark:bg-slate-900 dark:text-slate-300"
+                        className="rounded-md border border-slate-300/80 bg-slate-100 px-3 py-1 font-mono text-xs font-semibold text-slate-900 sm:text-sm dark:border-transparent dark:bg-slate-900 dark:font-normal dark:text-slate-300"
                       >
                         {course}
                       </span>

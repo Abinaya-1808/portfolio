@@ -33,40 +33,40 @@ export default function Hero({ onNavigate }) {
 
       <div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12">
         <div className="lg:col-span-7">
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold text-emerald-700 sm:text-sm dark:text-emerald-300">
+          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-600/40 bg-emerald-500/15 px-4 py-1.5 text-xs font-bold text-emerald-800 sm:text-sm dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300">
             <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-500" />
             <span>{personalInfo.availability}</span>
           </div>
 
-          <h1 className="mt-5 font-display text-[clamp(1.65rem,6.6vw,3.5rem)] font-extrabold tracking-tight text-slate-900 dark:text-white">
-            <span className="block text-xl font-bold text-slate-600 sm:text-2xl dark:text-slate-300">
+          <h1 className="mt-5 font-display text-[clamp(1.65rem,6.6vw,3.5rem)] font-extrabold tracking-tight text-slate-950 dark:text-white">
+            <span className="block text-xl font-bold text-slate-800 sm:text-2xl dark:text-slate-300">
               Hi, I&apos;m
             </span>
-            <span className="mt-1 inline-block max-w-full whitespace-nowrap bg-gradient-to-r from-sky-500 via-cyan-400 to-indigo-500 bg-clip-text pb-2 leading-[1.2] text-transparent">
+            <span className="mt-1 inline-block max-w-full whitespace-nowrap bg-gradient-to-r from-sky-600 via-cyan-600 to-indigo-600 bg-clip-text pb-2 leading-[1.2] text-transparent dark:from-sky-500 dark:via-cyan-400 dark:to-indigo-500">
               {personalInfo.name}
             </span>
           </h1>
 
-          <div className="mt-2 flex items-center gap-2.5 text-lg font-semibold text-slate-700 sm:text-2xl dark:text-slate-200">
-            <Sparkles className="h-5 w-5 shrink-0 text-sky-500" />
+          <div className="mt-2 flex items-center gap-2.5 text-lg font-bold text-slate-900 sm:text-2xl dark:text-slate-200">
+            <Sparkles className="h-5 w-5 shrink-0 text-sky-600 dark:text-sky-500" />
             <span>{personalInfo.roles[roleIndex]}</span>
           </div>
 
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-[1.08rem] dark:text-slate-300">
+          <p className="mt-5 max-w-2xl text-base font-medium leading-relaxed text-slate-800 sm:text-[1.08rem] dark:font-normal dark:text-slate-300">
             {personalInfo.intro}
           </p>
 
-          <div className="mt-6 flex flex-wrap gap-2.5 text-sm font-medium">
-            <span className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/90 px-3.5 py-2 text-slate-700 shadow-xs dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200">
-              <GraduationCap className="h-4 w-4 text-sky-500" />
+          <div className="mt-6 flex flex-wrap gap-2.5 text-sm font-semibold">
+            <span className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-slate-900 shadow-xs dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200">
+              <GraduationCap className="h-4 w-4 text-sky-600 dark:text-sky-500" />
               {personalInfo.college} • {personalInfo.yearOfStudy}
             </span>
-            <span className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/90 px-3.5 py-2 text-slate-700 shadow-xs dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200">
-              <Award className="h-4 w-4 text-indigo-500" />
+            <span className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-slate-900 shadow-xs dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200">
+              <Award className="h-4 w-4 text-indigo-600 dark:text-indigo-500" />
               CGPA: {personalInfo.cgpa}
             </span>
-            <span className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/90 px-3.5 py-2 text-slate-700 shadow-xs dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200">
-              <MapPin className="h-4 w-4 text-emerald-500" />
+            <span className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-slate-900 shadow-xs dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200">
+              <MapPin className="h-4 w-4 text-emerald-600 dark:text-emerald-500" />
               {personalInfo.location}
             </span>
           </div>
@@ -100,8 +100,8 @@ export default function Hero({ onNavigate }) {
             </button>
           </div>
 
-          <div className="mt-8 border-t border-slate-200/80 pt-6 dark:border-slate-800/80">
-            <p className="mb-3 text-xs font-semibold tracking-wider text-slate-500 uppercase sm:text-sm dark:text-slate-400">
+          <div className="mt-8 border-t border-slate-300/80 pt-6 dark:border-slate-800/80">
+            <p className="mb-3 text-xs font-bold tracking-wider text-slate-700 uppercase sm:text-sm dark:font-semibold dark:text-slate-400">
               Connect &amp; Coding Profiles
             </p>
             <div className="flex flex-wrap gap-2.5">
@@ -111,7 +111,7 @@ export default function Hero({ onNavigate }) {
                   href={link.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white/80 px-3.5 py-2 text-xs font-medium text-slate-700 transition-all hover:border-sky-400 hover:text-sky-600 sm:text-sm dark:border-slate-800 dark:bg-slate-900/70 dark:text-slate-300 dark:hover:border-sky-500/60 dark:hover:text-sky-400"
+                  className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-800 transition-all hover:border-sky-500 hover:text-sky-700 sm:text-sm dark:border-slate-800 dark:bg-slate-900/70 dark:font-medium dark:text-slate-300 dark:hover:border-sky-500/60 dark:hover:text-sky-400"
                 >
                   <Code2 className="h-4 w-4 text-sky-500" />
                   <span>{link.name}</span>
@@ -136,19 +136,19 @@ export default function Hero({ onNavigate }) {
               </div>
 
               <div className="mt-3 grid grid-cols-2 gap-2.5">
-                <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-3 dark:border-slate-800 dark:bg-slate-900/80">
-                  <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                <div className="rounded-xl border border-slate-300/80 bg-slate-50 p-3 dark:border-slate-800 dark:bg-slate-900/80">
+                  <p className="text-xs font-semibold text-slate-600 dark:font-medium dark:text-slate-400">
                     Degree
                   </p>
-                  <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">
+                  <p className="mt-0.5 text-sm font-bold text-slate-950 dark:text-white">
                     B.Tech – AI &amp; DS
                   </p>
                 </div>
-                <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-3 dark:border-slate-800 dark:bg-slate-900/80">
-                  <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                <div className="rounded-xl border border-slate-300/80 bg-slate-50 p-3 dark:border-slate-800 dark:bg-slate-900/80">
+                  <p className="text-xs font-semibold text-slate-600 dark:font-medium dark:text-slate-400">
                     Current Year
                   </p>
-                  <p className="mt-0.5 text-sm font-bold text-sky-600 dark:text-sky-400">
+                  <p className="mt-0.5 text-sm font-bold text-sky-700 dark:text-sky-400">
                     3rd Year • CGPA 8.1
                   </p>
                 </div>

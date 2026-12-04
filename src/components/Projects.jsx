@@ -28,7 +28,7 @@ export default function Projects() {
             Projects Showcase
           </h2>
         </div>
-        <p className="max-w-md text-sm text-slate-600 dark:text-slate-400">
+        <p className="max-w-md text-base font-medium text-slate-700 dark:font-normal dark:text-slate-400">
           Production-deployed web platforms and AI applications. Click any project to inspect full details and screenshot walkthroughs.
         </p>
       </div>
@@ -105,7 +105,7 @@ export default function Projects() {
                   {project.title}
                 </h3>
 
-                <p className="mt-2.5 line-clamp-3 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+                <p className="mt-2.5 line-clamp-3 text-base font-medium leading-relaxed text-slate-800 dark:font-normal dark:text-slate-300">
                   {project.summary}
                 </p>
 
@@ -113,7 +113,7 @@ export default function Projects() {
                   {project.techStack.slice(0, 6).map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-md border border-slate-200/80 bg-slate-50 px-2.5 py-1 font-mono text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+                      className="rounded-md border border-slate-300 bg-slate-50 px-2.5 py-1 font-mono text-xs font-semibold text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:font-normal dark:text-slate-300"
                     >
                       {tech}
                     </span>

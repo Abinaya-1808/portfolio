@@ -45,7 +45,7 @@ export default function Navbar({
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 text-sm font-extrabold text-white shadow-md shadow-sky-500/20 transition-transform group-hover:scale-105">
             SA
           </span>
-          <span className="hidden sm:inline">Sabari Abinaya K</span>
+          <span className="hidden font-bold sm:inline">Sabari Abinaya K</span>
         </button>
 
         <nav className="hidden items-center gap-1 lg:flex">
@@ -56,10 +56,10 @@ export default function Navbar({
                 key={item.id}
                 type="button"
                 onClick={() => handleNavClick(item.id)}
-                className={`rounded-lg px-3.5 py-2 text-[15px] font-medium transition-colors ${
+                className={`rounded-lg px-3.5 py-2 text-[15px] font-semibold transition-colors ${
                   isActive
-                    ? "bg-sky-500/12 font-semibold text-sky-600 dark:bg-sky-500/15 dark:text-sky-400"
-                    : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white"
+                    ? "bg-sky-500/15 font-bold text-sky-700 dark:bg-sky-500/15 dark:text-sky-400"
+                    : "text-slate-800 hover:bg-slate-200/70 hover:text-slate-950 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white"
                 }`}
               >
                 {item.label}
@@ -109,10 +109,10 @@ export default function Navbar({
                   key={item.id}
                   type="button"
                   onClick={() => handleNavClick(item.id)}
-                  className={`rounded-lg px-3 py-2.5 text-left text-sm font-medium ${
+                  className={`rounded-lg px-3 py-2.5 text-left text-sm font-semibold ${
                     isActive
-                      ? "bg-sky-500/12 font-semibold text-sky-600 dark:bg-sky-500/15 dark:text-sky-400"
-                      : "text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800/70"
+                      ? "bg-sky-500/15 font-bold text-sky-700 dark:bg-sky-500/15 dark:text-sky-400"
+                      : "text-slate-800 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800/70"
                   }`}
                 >
                   {item.label}
