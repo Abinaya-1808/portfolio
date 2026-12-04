@@ -68,21 +68,11 @@ export default function App() {
     const hash = window.location.hash.replace("#", "").toLowerCase();
     return SECTION_META[hash] ? hash : "home";
   });
-  const [isDark, setIsDark] = useState(() => {
-    const saved = localStorage.getItem("portfolio-theme");
-    return saved ? saved === "dark" : true;
-  });
 
   useEffect(() => {
-    const root = document.documentElement;
-    if (isDark) {
-      root.classList.add("dark");
-      localStorage.setItem("portfolio-theme", "dark");
-    } else {
-      root.classList.remove("dark");
-      localStorage.setItem("portfolio-theme", "light");
-    }
-  }, [isDark]);
+    document.documentElement.classList.add("dark");
+    localStorage.removeItem("portfolio-theme");
+  }, []);
 
   // Dynamic document title & meta description
   useEffect(() => {
@@ -179,10 +169,8 @@ export default function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col overflow-x-clip bg-[#f8fafc] text-slate-900 dark:bg-[#060b16] dark:text-slate-100">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-[#060b16] text-slate-100">
       <Navbar
-        isDark={isDark}
-        onToggleTheme={() => setIsDark((prev) => !prev)}
         activePage={isNotFound ? "" : activeSection}
         onNavigate={navigateToSection}
       />

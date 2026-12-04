@@ -4,10 +4,10 @@
 
 @layer base {
   :root {
-    --bg-primary: #f1f5f9;
-    --bg-secondary: #ffffff;
-    --text-primary: #020617;
-    --text-secondary: #334155;
+    --bg-primary: #060b16;
+    --bg-secondary: #0d1526;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
   }
 
   .dark {

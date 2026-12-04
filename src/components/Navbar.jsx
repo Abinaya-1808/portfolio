@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Download, Menu, Moon, Sun, X } from "lucide-react";
+import { Download, Menu, X } from "lucide-react";
 import { personalInfo } from "../data/portfolioData";
 
 const navItems = [
@@ -13,8 +13,6 @@ const navItems = [
 ];
 
 export default function Navbar({
-  isDark,
-  onToggleTheme,
   activePage,
   onNavigate,
 }) {
@@ -69,15 +67,6 @@ export default function Navbar({
         </nav>
 
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={onToggleTheme}
-            aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
-            className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-700 transition-colors hover:border-sky-400 hover:text-sky-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-sky-500/60 dark:hover:text-sky-400"
-          >
-            {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-          </button>
-
           <a
             href={personalInfo.resumeUrl}
             download="Sabari_Abinaya_K_Resume.pdf"
