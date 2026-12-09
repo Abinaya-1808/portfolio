@@ -39,7 +39,7 @@ const SECTION_META = {
   certifications: {
     title: "Certificates & Badges | Sabari Abinaya K",
     description:
-      "Verified certifications from NPTEL, AWS, IBM, University of Pennsylvania, Infosys, Cisco, MongoDB, Skill India, and Salesforce Trailhead.",
+      "Verified certifications from NPTEL, AWS, Infosys, Simplilearn, Cisco, Skill India, and Salesforce Trailhead.",
   },
   contact: {
     title: "Contact | Sabari Abinaya K",
@@ -68,11 +68,24 @@ export default function App() {
     const hash = window.location.hash.replace("#", "").toLowerCase();
     return SECTION_META[hash] ? hash : "home";
   });
+  const [isDark, setIsDark] = useState(() => {
+    const saved = localStorage.getItem("portfolio-theme");
+    return saved ? saved === "dark" : true;
+  });
 
   useEffect(() => {
-    document.documentElement.classList.add("dark");
-    localStorage.removeItem("portfolio-theme");
-  }, []);
+    const root = document.documentElement;
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (isDark) {
+      root.classList.add("dark");
+      localStorage.setItem("portfolio-theme", "dark");
+      if (metaTheme) metaTheme.setAttribute("content", "#080808");
+    } else {
+      root.classList.remove("dark");
+      localStorage.setItem("portfolio-theme", "light");
+      if (metaTheme) metaTheme.setAttribute("content", "#FFFFFF");
+    }
+  }, [isDark]);
 
   // Dynamic document title & meta description
   useEffect(() => {
@@ -169,8 +182,10 @@ export default function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col overflow-x-clip bg-[#060b16] text-slate-100">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-[#FFFFFF] text-[#51464A] dark:bg-[#080808] dark:text-[#F5F0F1]">
       <Navbar
+        isDark={isDark}
+        onToggleTheme={() => setIsDark((prev) => !prev)}
         activePage={isNotFound ? "" : activeSection}
         onNavigate={navigateToSection}
       />

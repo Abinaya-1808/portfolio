@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Download, Menu, X } from "lucide-react";
+import { Download, Menu, Moon, Sun, X } from "lucide-react";
 import { personalInfo } from "../data/portfolioData";
 
 const navItems = [
@@ -13,6 +13,8 @@ const navItems = [
 ];
 
 export default function Navbar({
+  isDark,
+  onToggleTheme,
   activePage,
   onNavigate,
 }) {
@@ -33,14 +35,14 @@ export default function Navbar({
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/80 backdrop-blur-xl transition-colors dark:border-slate-800/80 dark:bg-[#060b16]/80">
+    <header className="sticky top-0 z-40 border-b border-[#E8DADD] bg-[#FFFFFF]/90 backdrop-blur-xl transition-colors dark:border-[#350B16] dark:bg-[#080808]/90">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
         <button
           type="button"
           onClick={() => handleNavClick("home")}
-          className="group flex items-center gap-2.5 text-left font-display text-lg font-bold tracking-tight text-slate-900 dark:text-white"
+          className="group flex items-center gap-2.5 text-left font-display text-lg font-bold tracking-tight text-[#160609] dark:text-[#FFFFFF]"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 text-sm font-extrabold text-white shadow-md shadow-sky-500/20 transition-transform group-hover:scale-105">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#350B16] via-[#5B1020] to-[#8E263D] text-sm font-extrabold text-[#FFFFFF] shadow-md shadow-[#5B1020]/30 transition-transform group-hover:scale-105">
             SA
           </span>
           <span className="hidden font-bold sm:inline">Sabari Abinaya K</span>
@@ -54,10 +56,10 @@ export default function Navbar({
                 key={item.id}
                 type="button"
                 onClick={() => handleNavClick(item.id)}
-                className={`rounded-lg px-3.5 py-2 text-[15px] font-semibold transition-colors ${
+                className={`rounded-lg px-3.5 py-2 text-[15px] font-semibold transition-all ${
                   isActive
-                    ? "bg-sky-500/15 font-bold text-sky-700 dark:bg-sky-500/15 dark:text-sky-400"
-                    : "text-slate-800 hover:bg-slate-200/70 hover:text-slate-950 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white"
+                    ? "bg-[#5B1020] text-[#FFFFFF] shadow-sm shadow-[#5B1020]/30 dark:bg-[#350B16] dark:text-[#FFFFFF] dark:ring-1 dark:ring-[#8E263D]/60"
+                    : "text-[#51464A] hover:bg-[#F8F3F4] hover:text-[#160609] dark:text-[#A9A1A3] dark:hover:bg-[#160609] dark:hover:text-[#FFFFFF]"
                 }`}
               >
                 {item.label}
@@ -67,10 +69,19 @@ export default function Navbar({
         </nav>
 
         <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#E8DADD] bg-[#F8F3F4] text-[#5B1020] transition-all hover:border-[#8E263D] hover:bg-[#5B1020] hover:text-[#FFFFFF] dark:border-[#350B16] dark:bg-[#160609] dark:text-[#F5F0F1] dark:hover:border-[#8E263D] dark:hover:text-[#FFFFFF]"
+          >
+            {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+          </button>
+
           <a
             href={personalInfo.resumeUrl}
             download="Sabari_Abinaya_K_Resume.pdf"
-            className="hidden items-center gap-2 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 px-3.5 py-2 text-sm font-semibold text-white shadow-md shadow-sky-500/20 transition-all hover:brightness-110 sm:inline-flex"
+            className="btn-primary-burgundy hidden items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold sm:inline-flex"
           >
             <Download className="h-4 w-4" />
             <span>Resume</span>
@@ -81,7 +92,7 @@ export default function Navbar({
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
-            className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 text-slate-700 lg:hidden dark:border-slate-800 dark:text-slate-200"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#E8DADD] bg-[#F8F3F4] text-[#160609] lg:hidden dark:border-[#350B16] dark:bg-[#160609] dark:text-[#FFFFFF]"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -89,7 +100,7 @@ export default function Navbar({
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-slate-200 bg-white px-4 py-4 lg:hidden dark:border-slate-800 dark:bg-[#080f1e]">
+        <div className="border-t border-[#E8DADD] bg-[#FFFFFF] px-4 py-4 lg:hidden dark:border-[#350B16] dark:bg-[#080808]">
           <div className="flex flex-col gap-1">
             {navItems.map((item) => {
               const isActive = activePage === item.id;
@@ -98,10 +109,10 @@ export default function Navbar({
                   key={item.id}
                   type="button"
                   onClick={() => handleNavClick(item.id)}
-                  className={`rounded-lg px-3 py-2.5 text-left text-sm font-semibold ${
+                  className={`rounded-lg px-3 py-2.5 text-left text-sm font-semibold transition-colors ${
                     isActive
-                      ? "bg-sky-500/15 font-bold text-sky-700 dark:bg-sky-500/15 dark:text-sky-400"
-                      : "text-slate-800 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800/70"
+                      ? "bg-[#5B1020] text-[#FFFFFF] dark:bg-[#350B16] dark:ring-1 dark:ring-[#8E263D]/60"
+                      : "text-[#51464A] hover:bg-[#F8F3F4] hover:text-[#160609] dark:text-[#F5F0F1] dark:hover:bg-[#160609]"
                   }`}
                 >
                   {item.label}
@@ -112,7 +123,7 @@ export default function Navbar({
               href={personalInfo.resumeUrl}
               download="Sabari_Abinaya_K_Resume.pdf"
               onClick={() => setMobileOpen(false)}
-              className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 px-4 py-2.5 text-sm font-semibold text-white"
+              className="btn-primary-burgundy mt-2 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold"
             >
               <Download className="h-4 w-4" />
               <span>Download Resume</span>

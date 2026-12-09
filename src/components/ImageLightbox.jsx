@@ -15,19 +15,19 @@ export default function ImageLightbox({ item, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#080808]/85 p-4 backdrop-blur-sm"
       onClick={onClose}
     >
       <div
-        className="relative max-h-[92vh] w-full max-w-4xl overflow-hidden rounded-2xl border border-slate-700 bg-white shadow-2xl dark:bg-[#0b1221]"
+        className="relative max-h-[92vh] w-full max-w-4xl overflow-hidden rounded-2xl border border-[#E8DADD] bg-[#FFFFFF] shadow-2xl dark:border-[#350B16] dark:bg-[#160609]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-start justify-between gap-4 border-b border-slate-200/80 px-5 py-4 dark:border-slate-800">
+        <div className="flex items-start justify-between gap-4 border-b border-[#E8DADD] px-5 py-4 dark:border-[#350B16]">
           <div>
-            <h3 className="font-display text-base font-bold text-slate-900 sm:text-lg dark:text-white">
+            <h3 className="font-display text-base font-extrabold text-[#160609] sm:text-lg dark:font-bold dark:text-[#FFFFFF]">
               {item.title}
             </h3>
-            <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+            <p className="mt-0.5 text-xs font-medium text-[#51464A] dark:font-normal dark:text-[#A9A1A3]">
               {item.issuer}
               {item.date ? ` • ${item.date}` : ""}
               {item.certId ? ` • ID: ${item.certId}` : ""}
@@ -40,7 +40,7 @@ export default function ImageLightbox({ item, onClose }) {
                 href={item.verifyUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg bg-sky-500/15 px-3 py-1.5 text-xs font-semibold text-sky-600 hover:bg-sky-500 hover:text-white dark:text-sky-400"
+                className="btn-primary-burgundy inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold"
               >
                 <ExternalLink className="h-3.5 w-3.5" />
                 <span>Verify</span>
@@ -51,7 +51,7 @@ export default function ImageLightbox({ item, onClose }) {
                 href={item.pdfUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:border-sky-400 dark:border-slate-700 dark:text-slate-200"
+                className="btn-secondary-burgundy inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold"
               >
                 <FileText className="h-3.5 w-3.5" />
                 <span>Original PDF</span>
@@ -61,14 +61,14 @@ export default function ImageLightbox({ item, onClose }) {
               type="button"
               onClick={onClose}
               aria-label="Close lightbox"
-              className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+              className="surface-inner flex h-8 w-8 items-center justify-center rounded-lg border text-[#160609] hover:border-[#8E263D] dark:text-[#F5F0F1]"
             >
               <X className="h-4 w-4" />
             </button>
           </div>
         </div>
 
-        <div className="flex max-h-[76vh] items-center justify-center overflow-auto bg-slate-100 p-4 dark:bg-slate-950">
+        <div className="flex max-h-[76vh] items-center justify-center overflow-auto bg-[#F8F3F4] p-4 dark:bg-[#080808]">
           <img
             src={item.image}
             alt={item.title}
@@ -79,4 +79,3 @@ export default function ImageLightbox({ item, onClose }) {
     </div>
   );
 }
-
