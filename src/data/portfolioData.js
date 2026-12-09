@@ -518,15 +518,6 @@ export const certificates = [
     pdfUrl: "/assets/certificates/pdfs/cisco-data-analytics-essentials.pdf",
   },
   {
-    id: "cisco-py-2",
-    title: "Python Essentials 2",
-    issuer: "Cisco Networking Academy & Python Institute",
-    date: "06 Feb 2026",
-    category: "Cisco",
-    image: "/assets/certificates/cisco-python-essentials-2.jpg",
-    pdfUrl: "/assets/certificates/pdfs/cisco-python-essentials-2.pdf",
-  },
-  {
     id: "cisco-py-1",
     title: "Python Essentials 1",
     issuer: "Cisco Networking Academy & Python Institute",
